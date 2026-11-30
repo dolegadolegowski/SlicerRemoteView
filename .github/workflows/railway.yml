@@ -58,7 +58,7 @@ jobs:
       - if: env.HAS_TOKEN == 'true'
         run: npm run typecheck --prefix .railway
       - if: env.HAS_TOKEN == 'true'
-        uses: railwayapp/config@9e17d413dbe219f19d62538d9c06b5dbb5e9abf8 # v1.2.0
+        uses: railwayapp/config@71a26b7e0f7abd0a2c5700007f2dfe2722c1fb4e # v1.3.0
         with:
           command: plan
           railway-token: ${{ secrets.RAILWAY_TOKEN }}
@@ -79,7 +79,7 @@ jobs:
           persist-credentials: false
       # Applies the plan artifact of the merged pull request; it fails when .railway/ or the environment changed
       # since that plan, or when there is no plan (a direct push to main).
-      - uses: railwayapp/config@9e17d413dbe219f19d62538d9c06b5dbb5e9abf8 # v1.2.0
+      - uses: railwayapp/config@71a26b7e0f7abd0a2c5700007f2dfe2722c1fb4e # v1.3.0
         with:
           command: apply
           railway-token: ${{ secrets.RAILWAY_TOKEN }}
